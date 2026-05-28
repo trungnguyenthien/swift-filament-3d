@@ -1,0 +1,47 @@
+# Xcode
+# =========================
+build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+!xcshareddata/
+*.xcuserstate
+xcuserdata/
+*.xcbkptlist
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Tuist
+# =========================
+.tuist/
+Derived/
+
+# Swift Package Manager
+# =========================
+.build/
+.swiftpm/
+
+# Google Filament & Heavy Binaries
+# =========================
+ThirdParty/Filament/filament/
+
+# macOS / OS-specific
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.SyncID
+.SyncState
+.Trash
+.VolumeIcon.icns
+.background
+.temporary
+.FindByContent
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.VolumeIcon.icns
