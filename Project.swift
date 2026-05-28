@@ -50,12 +50,14 @@ let project = Project(
             product: .app,
             bundleId: "com.trungnguyen.swiftfilament3d",
             infoPlist: .default,
-            sources: ["Sources/**"],
+            sources: ["Sources/**", "Core/src/**"],
+            resources: ["Core/materials/*.filamat"],
             dependencies: dependencies,
             settings: .settings(
                 base: [
                     "HEADER_SEARCH_PATHS": [
-                        "$(SRCROOT)/ThirdParty/Filament/filament/include"
+                        "$(SRCROOT)/ThirdParty/Filament/filament/include",
+                        "$(SRCROOT)/Core/src"
                     ],
                     "OTHER_CPLUSPLUSFLAGS": [
                         "-std=c++20"

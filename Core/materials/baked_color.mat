@@ -1,0 +1,17 @@
+material {
+    name : baked_color,
+    shadingModel : unlit,
+    parameters : [
+        {
+            type : float4,
+            name : color
+        }
+    ],
+}
+
+fragment {
+    void material(inout MaterialInputs inputs) {
+        prepareMaterial(inputs);
+        inputs.baseColor = materialParams.color;
+    }
+}

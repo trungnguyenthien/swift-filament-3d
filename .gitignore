@@ -25,6 +25,8 @@ Derived/
 # Google Filament & Heavy Binaries
 # =========================
 ThirdParty/Filament/filament/
+tools/matc
+Core/materials/*.filamat
 
 # macOS / OS-specific
 # =========================
